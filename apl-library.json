@@ -3,7 +3,7 @@
  "package": "keplergl",
  "version": "1.0.0",
  "title": "مكتبة keplergl للغة APL",
- "description": "مكتبة keplergl للغة APL. كلمات عربية للغة APL تلف حزمة keplergl.",
+ "description": "خرائط Kepler.gl داخل Jupyter بأسماء عربية: تحويل البيانات الجغرافية إلى JSON.",
  "entry": "keplergl_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
